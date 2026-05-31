@@ -35,8 +35,8 @@ const CreateReel = ({ onClose }) => {
   const [textShadow, setTextShadow] = useState(true);
 
   // Position & Alignment
-  const [englishPosition, setEnglishPosition] = useState(30);
-  const [tamilPosition, setTamilPosition] = useState(42);
+  const [englishPosition, setEnglishPosition] = useState(20);
+  const [tamilPosition, setTamilPosition] = useState(35);
   const [alignment, setAlignment] = useState("left");
 
   // Reel Settings
